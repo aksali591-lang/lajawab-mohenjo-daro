@@ -21,7 +21,7 @@ img{max-width:100%;border-radius:12px}
 
 /* ===== مکيه تصوير ===== */
 .hero{min-height:100svh;display:flex;align-items:flex-end;padding-bottom:12vh;color:#fff3dc;
-  background:linear-gradient(to top,#35130af2,#7a2f1688 55%,#d99a2b33),url("https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Mohenjo-daro-2010.jpg/1280px-Mohenjo-daro-2010.jpg") center/cover #7a3a22}
+  background:linear-gradient(to top,#35130af2,#7a2f1688 55%,#d99a2b33),url("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Great_bath_view_Mohenjodaro.JPG/1280px-Great_bath_view_Mohenjodaro.JPG") center/cover #7a3a22}
 .hero h1{color:#ffe3a6;font-size:clamp(3.2rem,12vw,7rem);animation:rise 1.2s ease both}
 .hero p{max-width:34rem;font-size:1.7rem;animation:rise 1.2s .25s ease both}
 .hero .btn{animation:rise 1.2s .5s ease both}
