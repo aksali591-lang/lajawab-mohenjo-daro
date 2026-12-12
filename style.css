@@ -1,0 +1,73 @@
+/* ===== رنگ: روشن انداز ===== */
+:root{--bg:#f7ecd6;--alt:#ecd9b4;--card:#fffaf0;--ink:#35190f;--clay:#9c3d22;--ochre:#d99a2b;--green:#3f5a36}
+/* اونداهو انداز: ڳاڙهي مٽيءَ جا رنگ */
+[data-theme="dark"]{--bg:#2a1710;--alt:#351e14;--card:#422619;--ink:#f7e7c8;--clay:#eea064;--green:#a9c08a}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font-family:Lateef,"Noto Naskh Arabic",serif;font-size:1.4rem;line-height:1.8}
+h1,h2,h3{font-weight:700;color:var(--clay);line-height:1.5}
+h2{font-size:2.6rem;margin-bottom:1.5rem}
+img{max-width:100%;border-radius:12px}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+
+/* ===== مٿيون مينيو ===== */
+.navbar{background:var(--card);border-bottom:4px solid var(--clay)}
+.navbar-brand,.nav-link,.icon,.navbar-toggler{color:var(--ink)!important;font-size:1.3rem}
+.navbar-brand{font-weight:700;font-size:1.7rem}
+.nav-link:hover{color:var(--clay)!important}
+.search{position:relative}
+#results{position:absolute;inset-inline:0;background:var(--card);box-shadow:0 8px 20px #0004;max-height:240px;overflow:auto}
+#results a{display:block;padding:4px 12px;color:var(--ink)}
+.found{background:#d99a2b55}
+
+/* ===== مکيه تصوير ===== */
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding-bottom:12vh;color:#fff3dc;
+  background:linear-gradient(to top,#35130af2,#7a2f1688 55%,#d99a2b33),url("https://commons.wikimedia.org/wiki/Special:FilePath/Mohenjo-daro-2010.jpg?width=1600") center/cover #7a3a22}
+.hero h1{color:#ffe3a6;font-size:clamp(3.2rem,12vw,7rem);animation:rise 1.2s ease both}
+.hero p{max-width:34rem;font-size:1.7rem;animation:rise 1.2s .25s ease both}
+.hero .btn{animation:rise 1.2s .5s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+
+/* سرن جي پٽي: 4:2:1 واري سنڌو سر کان متاثر */
+.bricks{height:28px;background:conic-gradient(from 90deg at 2px 2px,var(--clay) 90deg,var(--ochre) 0) 0 0/28px 14px}
+
+.sec{padding:4.5rem 0}
+.alt{background:var(--alt)}
+.btn-main{background:var(--ochre);color:#35190f;font-weight:700;font-size:1.4rem;padding:.3rem 1.6rem;border-radius:40px}
+.btn-main:hover{background:#f0b84a;color:#35190f}
+
+/* ===== ڪارڊ (محراب جهڙي شڪل) ===== */
+.card-h{height:100%;background:var(--card);border-radius:90px 90px 14px 14px;overflow:hidden;box-shadow:0 10px 26px #5a2a1530;transition:transform .3s}
+.card-h:hover,.card-h:focus{transform:translateY(-6px)}
+.card-h>img:not(.avatar),.pattern{width:100%;height:220px;object-fit:cover;border-radius:0}
+.pattern{background:repeating-conic-gradient(#9c3d22 0 25%,#d99a2b 0 50%) 0 0/32px 32px}
+.card-h h3,.card-h p{padding:0 1rem;margin-top:.6rem}
+
+/* ===== گيلري ۽ وڏي تصوير ===== */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.g-item{border:0;padding:0;position:relative;aspect-ratio:1;overflow:hidden;border-radius:12px;background:var(--clay)}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.g-item:hover img{transform:scale(1.08)}
+.g-item span{position:absolute;inset:auto 0 0;background:#35130acc;color:#ffe3a6}
+#lightbox{position:fixed;inset:0;z-index:2000;background:#1d0c06f2;color:#ffe3a6;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem}
+#lightbox[hidden]{display:none}
+#lightbox img{max-height:65vh}
+#lightbox button{background:var(--ochre);border:0;border-radius:30px;padding:.2rem 1.2rem;margin:.3rem}
+
+/* ===== ٽائيم لائين ===== */
+.tl{list-style:none;padding:0 1.5rem 0 0;border-right:4px solid var(--clay)}
+.tl li{position:relative;padding-bottom:1rem}
+.tl li::before{content:"";position:absolute;right:-2.2rem;top:12px;width:20px;height:20px;background:var(--ochre);border:4px solid var(--clay);border-radius:50%}
+
+.avatar{width:170px;height:170px;border-radius:50%;object-fit:cover;border:6px solid var(--ochre);margin:auto}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+.skills li{background:var(--green);color:var(--bg);padding:0 1rem;border-radius:30px}
+#form{max-width:560px}
+footer{text-align:center;padding:2rem}
+footer a{color:var(--clay)}
+#top{position:fixed;bottom:20px;left:20px;width:48px;height:48px;border-radius:50%;border:0;background:var(--clay);color:var(--bg);display:none;z-index:100}
+#loader{position:fixed;inset:0;z-index:3000;background:#7a2f16;color:#ffe3a6;display:grid;place-items:center;font-size:3rem;animation:hide .5s 2.5s forwards}
+#loader.done{display:none}
+@keyframes hide{to{opacity:0;visibility:hidden}}
+.js .reveal{opacity:0;translate:0 24px;transition:opacity .6s,translate .6s,transform .3s}
+.js .reveal.show{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}html{scroll-behavior:auto}}
