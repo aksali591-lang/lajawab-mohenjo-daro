@@ -66,7 +66,9 @@ let current = 0;
 function openImage(n) {
   current = (n + items.length) % items.length;
   const img = items[current].querySelector("img");
-  lightbox.querySelector("img").src = img.src.replace("width=600", "width=1400");
+  const big = lightbox.querySelector("img");
+  big.onerror = () => { big.onerror = null; big.src = img.src; }; // وڏي نه ملي ته ننڍي
+  big.src = img.src.replace("/500px-", "/960px-");
   lightbox.querySelector("figcaption").textContent = items[current].dataset.cap;
   lightbox.hidden = false;
   document.body.style.overflow = "hidden";
